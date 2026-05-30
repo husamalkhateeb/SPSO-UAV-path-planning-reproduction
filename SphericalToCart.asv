@@ -1,0 +1,7 @@
+xs = model.start(1);
+ys = model.start(2);
+zs = model.start(3);
+r = sol.r;
+phi = sol.phi;
+psi = sol.psi;
+

@@ -1,0 +1,10 @@
+Iteration 200: Best Cost = 4805.5179
+Best solution...
+
+bestPath = 
+
+  struct with fields:
+
+    x: [242.8625 266.0039 317.0694 331.3937 … ] (1×10 double)
+    y: [173.5006 217.4241 315.8291 330.5160 … ] (1×10 double)
+    z: [150.6939 139.5484 149.9999 151.7955 … ] (1×10 double)
